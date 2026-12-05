@@ -33,8 +33,8 @@ Check `TODO` comments in `src/data/content.ts` to:
 3. Replace the 4 LinkedIn post URLs with direct post permalinks if desired.
 4. Optionally add a Formspree endpoint in `contact.formspreeEndpoint`.
 
-## Deployment (Cloudflare Pages)
+## Deployment (Cloudflare Workers Assets / Pages)
 - **Build command**: `npm run build`
 - **Build output directory**: `dist`
-- **Environment variable**: `NODE_VERSION=20`
-- **SPA fallback**: Included in `public/_redirects` (`/* /index.html 200`)
+- **Environment variable**: `NODE_VERSION=20` (or later)
+- **SPA fallback**: Configured in `wrangler.jsonc` (`"not_found_handling": "single-page-application"`)
