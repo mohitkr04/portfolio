@@ -1,5 +1,8 @@
 # Mohit Kumar — Risk & Fraud Analyst Portfolio
 
+Live Site: **https://portfolio.mohitgupta-araria.workers.dev/**  
+GitHub Repository: **https://github.com/mohitkr04/portfolio**
+
 A modern, motion-rich, 3D animated personal portfolio built with **Vite**, **React**, **TypeScript**, **Tailwind CSS**, **Three.js (`@react-three/fiber` + `@react-three/drei`)**, **Framer Motion**, **GSAP + ScrollTrigger**, and **Lenis**.
 
 ## Tech Stack
@@ -28,13 +31,16 @@ All portfolio copy, metrics, experience, projects, LinkedIn data-analysis post l
 - `src/data/content.ts`
 
 Check `TODO` comments in `src/data/content.ts` to:
-1. Confirm whether to display the ~85% accuracy metric.
+1. Confirm whether to display the ~85% review accuracy improvement metric.
 2. Confirm the daily payout validation figure (`~Rs. 1 Cr`).
 3. Replace the 4 LinkedIn post URLs with direct post permalinks if desired.
 4. Optionally add a Formspree endpoint in `contact.formspreeEndpoint`.
 
-## Deployment (Cloudflare Workers Assets / Pages)
+## Deployment (Cloudflare Workers Static Assets / Pages)
+Connected directly to `mohitkr04/portfolio` (`main` branch) for automatic redeploys on every push:
+- **Live URL**: `https://portfolio.mohitgupta-araria.workers.dev/`
 - **Build command**: `npm run build`
-- **Build output directory**: `dist`
-- **Environment variable**: `NODE_VERSION=20` (or later)
+- **Deploy command**: `npx wrangler deploy`
+- **Output directory**: `dist`
+- **Node version**: `20` or later
 - **SPA fallback**: Configured in `wrangler.jsonc` (`"not_found_handling": "single-page-application"`)

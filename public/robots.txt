@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://mohit-portfolio.pages.dev/sitemap.xml
+Sitemap: https://portfolio.mohitgupta-araria.workers.dev/sitemap.xml
